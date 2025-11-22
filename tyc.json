@@ -1,0 +1,2045 @@
+{
+  "title": "114年桃園市政府警察局科技執法設備設置地點",
+  "update_date": "114年10月31日更新",
+  "data": {
+    "fixed_speed_red_light_cameras": [
+      {
+        "No": "1",
+        "Location": "桃園區成功路三段235號前",
+        "Direction": "往桃園市區方向",
+        "SpeedLimit": "40",
+        "Jurisdiction": "桃園分局",
+        "Function": "超速"
+      },
+      {
+        "No": "9",
+        "Location": "桃園區春日路561號前",
+        "Direction": "往桃園市區方向",
+        "SpeedLimit": "50",
+        "Jurisdiction": "桃園分局",
+        "Function": "超速"
+      },
+      {
+        "No": "3",
+        "Location": "桃園區富國路379號對面",
+        "Direction": "往蘆竹方向",
+        "SpeedLimit": "50",
+        "Jurisdiction": "桃園分局",
+        "Function": "超速"
+      },
+      {
+        "No": "4",
+        "Location": "桃園區大興西路與正光路口",
+        "Direction": "往南桃園交流道方向",
+        "SpeedLimit": "50",
+        "Jurisdiction": "桃園分局",
+        "Function": "超速、闖紅燈、未依標誌標線號誌"
+      },
+      {
+        "No": "5",
+        "Location": "桃園區大興西路與正光路口",
+        "Direction": "往永安路方向",
+        "SpeedLimit": "50",
+        "Jurisdiction": "桃園分局",
+        "Function": "超速、闖紅燈、未依標誌標線號誌"
+      },
+      {
+        "No": "6",
+        "Location": "桃園區莊敬路二段路燈桿(0716800)",
+        "Direction": "往寶慶路方向",
+        "SpeedLimit": "50",
+        "Jurisdiction": "桃園分局",
+        "Function": "超速"
+      },
+      {
+        "No": "7",
+        "Location": "桃園區溫州街69號對面",
+        "Direction": "往大興西路方向",
+        "SpeedLimit": "30",
+        "Jurisdiction": "桃園分局",
+        "Function": "超速"
+      },
+      {
+        "No": "8",
+        "Location": "桃園區文中路(中興國中前)",
+        "Direction": "雙向",
+        "SpeedLimit": "40",
+        "Jurisdiction": "桃園分局",
+        "Function": "超速"
+      },
+      {
+        "No": "9",
+        "Location": "中壢區中園路421號前",
+        "Direction": "往中壢方向",
+        "SpeedLimit": "50",
+        "Jurisdiction": "中壢分局",
+        "Function": "超速"
+      },
+      {
+        "No": "10",
+        "Location": "中壢區中正路四段353號前",
+        "Direction": "往中壢方向",
+        "SpeedLimit": "50",
+        "Jurisdiction": "中壢分局",
+        "Function": "超速"
+      },
+      {
+        "No": "11",
+        "Location": "中壢區中正路二段239巷口",
+        "Direction": "往中壢方向",
+        "SpeedLimit": "50",
+        "Jurisdiction": "中壢分局",
+        "Function": "超速"
+      },
+      {
+        "No": "12",
+        "Location": "中壢區新生路三段192號前",
+        "Direction": "往大圖方向",
+        "SpeedLimit": "50",
+        "Jurisdiction": "中壢分局",
+        "Function": "超速"
+      },
+      {
+        "No": "13",
+        "Location": "中壢區民族路六段360號前",
+        "Direction": "往新屋方向",
+        "SpeedLimit": "50",
+        "Jurisdiction": "中壢分局",
+        "Function": "超速"
+      },
+      {
+        "No": "14",
+        "Location": "中壢區新生路二段421號前",
+        "Direction": "往中壢方向",
+        "SpeedLimit": "50",
+        "Jurisdiction": "中壢分局",
+        "Function": "超速"
+      },
+      {
+        "No": "15",
+        "Location": "中壢區臺31線12.5K",
+        "Direction": "往北",
+        "SpeedLimit": "70",
+        "Jurisdiction": "中壢分局",
+        "Function": "超速"
+      },
+      {
+        "No": "16",
+        "Location": "中壢區中興路一段206號前",
+        "Direction": "雙向",
+        "SpeedLimit": "50",
+        "Jurisdiction": "中壢分局",
+        "Function": "超速"
+      },
+      {
+        "No": "17",
+        "Location": "中壢區中華路普忠路口",
+        "Direction": "往中壢方向",
+        "SpeedLimit": "50",
+        "Jurisdiction": "中壢分局",
+        "Function": "超速、闖紅燈、未依標誌標線號誌"
+      },
+      {
+        "No": "18",
+        "Location": "中壢區高鐵北路與青心路口",
+        "Direction": "往大園方向",
+        "SpeedLimit": "X",
+        "Jurisdiction": "中壢分局",
+        "Function": "闖紅燈,未依標誌標線號誌"
+      },
+      {
+        "No": "19",
+        "Location": "中壢區中園路2段346號",
+        "Direction": "往大園方向",
+        "SpeedLimit": "50",
+        "Jurisdiction": "中壢分局",
+        "Function": "超速"
+      },
+      {
+        "No": "20",
+        "Location": "中壢區普忠路581巷口",
+        "Direction": "往環中東路方向",
+        "SpeedLimit": "50",
+        "Jurisdiction": "中壢分局",
+        "Function": "超速"
+      },
+      {
+        "No": "21",
+        "Location": "中壢區普忠路770巷口",
+        "Direction": "往榮民南路方向",
+        "SpeedLimit": "50",
+        "Jurisdiction": "中壢分局",
+        "Function": "超速"
+      },
+      {
+        "No": "22",
+        "Location": "中壢區中豐北路與大圳路一段口",
+        "Direction": "往高鐵方向",
+        "SpeedLimit": "50",
+        "Jurisdiction": "中壢分局",
+        "Function": "超速"
+      },
+      {
+        "No": "23",
+        "Location": "中壢區中豐北路與大圳路一段口",
+        "Direction": "往市區方向",
+        "SpeedLimit": "50",
+        "Jurisdiction": "中壢分局",
+        "Function": "超速"
+      },
+      {
+        "No": "24",
+        "Location": "中壢區晉元路180號對面",
+        "Direction": "往榮民南路方向",
+        "SpeedLimit": "50",
+        "Jurisdiction": "中壢分局",
+        "Function": "超速"
+      },
+      {
+        "No": "25",
+        "Location": "中壢區環西路二段185之2號前",
+        "Direction": "往西",
+        "SpeedLimit": "50",
+        "Jurisdiction": "中壢分局",
+        "Function": "超速"
+      },
+      {
+        "No": "26",
+        "Location": "中壢區民權路五段65號前",
+        "Direction": "雙向",
+        "SpeedLimit": "50",
+        "Jurisdiction": "中壢分局",
+        "Function": "超速"
+      },
+      {
+        "No": "27",
+        "Location": "平鎮區陸橋南路與平德路口",
+        "Direction": "北上車道",
+        "SpeedLimit": "50",
+        "Jurisdiction": "平鎮分局",
+        "Function": "超速"
+      },
+      {
+        "No": "28",
+        "Location": "平鎮區中豐路山頂段531號",
+        "Direction": "往龍潭方向",
+        "SpeedLimit": "50",
+        "Jurisdiction": "平鎮分局",
+        "Function": "超速"
+      },
+      {
+        "No": "29",
+        "Location": "平鎮區中豐路與三興路岔路口",
+        "Direction": "往中壢方向",
+        "SpeedLimit": "50",
+        "Jurisdiction": "平鎮分局",
+        "Function": "超速"
+      },
+      {
+        "No": "30",
+        "Location": "平鎮區民族路雙連一段168號前",
+        "Direction": "新屋方向",
+        "SpeedLimit": "50",
+        "Jurisdiction": "平鎮分局",
+        "Function": "超速"
+      },
+      {
+        "No": "31",
+        "Location": "平鎮區金陵路五段96號旁",
+        "Direction": "往台66快速道路方向",
+        "SpeedLimit": "50",
+        "Jurisdiction": "平鎮分局",
+        "Function": "超速"
+      },
+      {
+        "No": "32",
+        "Location": "平鎮區延平路三段260巷口前",
+        "Direction": "往楊梅方向",
+        "SpeedLimit": "50",
+        "Jurisdiction": "平鎮分局",
+        "Function": "超速"
+      },
+      {
+        "No": "33",
+        "Location": "平鎮區中豐路與延平路口",
+        "Direction": "往平鎮方向",
+        "SpeedLimit": "X",
+        "Jurisdiction": "平鎮分局",
+        "Function": "闖紅燈、未依標誌標線號誌"
+      },
+      {
+        "No": "34",
+        "Location": "平鎮區中興路與南豐路口",
+        "Direction": "往埔心方向",
+        "SpeedLimit": "50",
+        "Jurisdiction": "平鎮分局",
+        "Function": "超速"
+      },
+      {
+        "No": "35",
+        "Location": "平鎮區金陵路與環南路口",
+        "Direction": "往平镇方向",
+        "SpeedLimit": "X",
+        "Jurisdiction": "平鎮分局",
+        "Function": "闖紅燈,未依標誌標線號誌"
+      },
+      {
+        "No": "36",
+        "Location": "平鎮區中興路平鎮段305號前",
+        "Direction": "往埔心方向",
+        "SpeedLimit": "50",
+        "Jurisdiction": "平鎮分局",
+        "Function": "超速"
+      },
+      {
+        "No": "37",
+        "Location": "平鎮區金陵路四段409號前80M處",
+        "Direction": "往環南路方向",
+        "SpeedLimit": "50",
+        "Jurisdiction": "平鎮分局",
+        "Function": "超速"
+      },
+      {
+        "No": "38",
+        "Location": "平鎮區營德路與華隆街口前150M處",
+        "Direction": "往龍岡路方向",
+        "SpeedLimit": "50",
+        "Jurisdiction": "平鎮分局",
+        "Function": "超速"
+      },
+      {
+        "No": "39",
+        "Location": "平鎮區快速路一段(66線快速路24K160下方)",
+        "Direction": "大溪方向",
+        "SpeedLimit": "50",
+        "Jurisdiction": "平鎮分局",
+        "Function": "超速、闖紅燈、未依標誌標線號誌"
+      },
+      {
+        "No": "40",
+        "Location": "平鎮區中豐路一段255號前(南往北)",
+        "Direction": "往北",
+        "SpeedLimit": "50",
+        "Jurisdiction": "平鎮分局",
+        "Function": "超速"
+      },
+      {
+        "No": "41",
+        "Location": "八德區和強路58號前(西往東)",
+        "Direction": "往來",
+        "SpeedLimit": "50",
+        "Jurisdiction": "八德分局",
+        "Function": "超速"
+      },
+      {
+        "No": "42",
+        "Location": "八德區介壽路二段陸軍218營站前",
+        "Direction": "往大溪方向",
+        "SpeedLimit": "50",
+        "Jurisdiction": "八德分局",
+        "Function": "超速"
+      },
+      {
+        "No": "43",
+        "Location": "八德區中華路龍壽街口署立桃園醫院前",
+        "Direction": "往桃園方向",
+        "SpeedLimit": "50",
+        "Jurisdiction": "八德分局",
+        "Function": "超速"
+      },
+      {
+        "No": "44",
+        "Location": "八德區和強路127號前",
+        "Direction": "往桃園方向",
+        "SpeedLimit": "50",
+        "Jurisdiction": "八德分局",
+        "Function": "超速"
+      },
+      {
+        "No": "45",
+        "Location": "八德區新生路段近龍宮街36巷9弄口",
+        "Direction": "往平鎮方向",
+        "SpeedLimit": "50",
+        "Jurisdiction": "八德分局",
+        "Function": "超速"
+      },
+      {
+        "No": "46",
+        "Location": "八德區興豐路1176號(往八德方向)",
+        "Direction": "八德方向",
+        "SpeedLimit": "50",
+        "Jurisdiction": "八德分局",
+        "Function": "超速"
+      },
+      {
+        "No": "47",
+        "Location": "大溪區石園路327號前",
+        "Direction": "員樹林方向",
+        "SpeedLimit": "60",
+        "Jurisdiction": "大溪分局",
+        "Function": "超速"
+      },
+      {
+        "No": "48",
+        "Location": "大溪區信義路永福派出所前",
+        "Direction": "往北(大溪方向)",
+        "SpeedLimit": "50",
+        "Jurisdiction": "大溪分局",
+        "Function": "超速"
+      },
+      {
+        "No": "49",
+        "Location": "大溪區崎頂下坡路段",
+        "Direction": "往大溪方向",
+        "SpeedLimit": "50",
+        "Jurisdiction": "大溪分局",
+        "Function": "超速"
+      },
+      {
+        "No": "50",
+        "Location": "大溪區瑞安路一段(臺4線29K+650)崁津橋前",
+        "Direction": "往大路方向",
+        "SpeedLimit": "60",
+        "Jurisdiction": "大溪分局",
+        "Function": "超速"
+      },
+      {
+        "No": "51",
+        "Location": "大溪區介壽路與仁善街口",
+        "Direction": "往大溪方向",
+        "SpeedLimit": "50",
+        "Jurisdiction": "大溪分局",
+        "Function": "超速"
+      },
+      {
+        "No": "52",
+        "Location": "大溪區大鶯路769號",
+        "Direction": "往大溪方向",
+        "SpeedLimit": "40",
+        "Jurisdiction": "大溪分局",
+        "Function": "超速"
+      },
+      {
+        "No": "53",
+        "Location": "大溪區康莊路5段6號",
+        "Direction": "龍潭方向",
+        "SpeedLimit": "60",
+        "Jurisdiction": "大溪分局",
+        "Function": "超速"
+      },
+      {
+        "No": "54",
+        "Location": "大溪區埔頂路二段72號前",
+        "Direction": "往八德方向",
+        "SpeedLimit": "50",
+        "Jurisdiction": "大溪分局",
+        "Function": "超速"
+      },
+      {
+        "No": "55",
+        "Location": "大溪區永昌路 66線路口",
+        "Direction": "往中壢方向",
+        "SpeedLimit": "X",
+        "Jurisdiction": "大溪分局",
+        "Function": "闖紅燈,未依標誌標線號誌"
+      },
+      {
+        "No": "56",
+        "Location": "大溪區復興路二段20號前",
+        "Direction": "往復興方向",
+        "SpeedLimit": "40",
+        "Jurisdiction": "大溪分局",
+        "Function": "超速"
+      },
+      {
+        "No": "57",
+        "Location": "大溪區仁和路二段517巷口",
+        "Direction": "雙向",
+        "SpeedLimit": "50",
+        "Jurisdiction": "大溪分局",
+        "Function": "超速"
+      },
+      {
+        "No": "58",
+        "Location": "大溪區康莊路三段632號對面(台4現34K+200處)",
+        "Direction": "往大溪方向",
+        "SpeedLimit": "60",
+        "Jurisdiction": "大溪分局",
+        "Function": "超速"
+      },
+      {
+        "No": "59",
+        "Location": "大溪區台七乙線9.1K處",
+        "Direction": "雙向",
+        "SpeedLimit": "40",
+        "Jurisdiction": "大溪分局",
+        "Function": "超速"
+      },
+      {
+        "No": "60",
+        "Location": "大溪區台七乙線8.8K處",
+        "Direction": "往大溪方向",
+        "SpeedLimit": "40",
+        "Jurisdiction": "大溪分局",
+        "Function": "超速"
+      },
+      {
+        "No": "61",
+        "Location": "大溪區月眉路1號前約120M處",
+        "Direction": "往桃園方向",
+        "SpeedLimit": "50",
+        "Jurisdiction": "大溪分局",
+        "Function": "超速"
+      },
+      {
+        "No": "62",
+        "Location": "復興區台七線羅浮82號",
+        "Direction": "大溪方向",
+        "SpeedLimit": "40",
+        "Jurisdiction": "大溪分局",
+        "Function": "超速"
+      },
+      {
+        "No": "63",
+        "Location": "復興區台七線17.9K處",
+        "Direction": "雙向",
+        "SpeedLimit": "40",
+        "Jurisdiction": "大溪分局",
+        "Function": "超速"
+      },
+      {
+        "No": "64",
+        "Location": "復興區桃118縣道49K處",
+        "Direction": "雙向",
+        "SpeedLimit": "30",
+        "Jurisdiction": "大溪分局",
+        "Function": "超速"
+      },
+      {
+        "No": "65",
+        "Location": "龜山區復興三路500號對面",
+        "Direction": "往大埔方向",
+        "SpeedLimit": "50",
+        "Jurisdiction": "龜山分局",
+        "Function": "超速"
+      },
+      {
+        "No": "66",
+        "Location": "龜山區萬壽路一段17K+960M",
+        "Direction": "北上車道",
+        "SpeedLimit": "50",
+        "Jurisdiction": "龜山分局",
+        "Function": "超速"
+      },
+      {
+        "No": "67",
+        "Location": "龜山區東萬壽路與龍校街121巷6弄口",
+        "Direction": "南下車道",
+        "SpeedLimit": "50",
+        "Jurisdiction": "龜山分局",
+        "Function": "超速"
+      },
+      {
+        "No": "68",
+        "Location": "龜山區東萬壽路622號前",
+        "Direction": "北上車道",
+        "SpeedLimit": "50",
+        "Jurisdiction": "龜山分局",
+        "Function": "超速"
+      },
+      {
+        "No": "69",
+        "Location": "龜山區振興路829巷口号",
+        "Direction": "往體育大學方向",
+        "SpeedLimit": "50",
+        "Jurisdiction": "龜山分局",
+        "Function": "超速"
+      },
+      {
+        "No": "70",
+        "Location": "龜山區忠義路一段1196-15號前",
+        "Direction": "雙向",
+        "SpeedLimit": "60",
+        "Jurisdiction": "龜山分局",
+        "Function": "超速"
+      },
+      {
+        "No": "71",
+        "Location": "龜山區忠義路一段18K+660前",
+        "Direction": "雙向",
+        "SpeedLimit": "60",
+        "Jurisdiction": "龜山分局",
+        "Function": "超速"
+      },
+      {
+        "No": "72",
+        "Location": "龜山區樂善村青山路2K",
+        "Direction": "往新莊方向",
+        "SpeedLimit": "50",
+        "Jurisdiction": "龜山分局",
+        "Function": "超速"
+      },
+      {
+        "No": "73",
+        "Location": "龜山區振興路1169號前",
+        "Direction": "往龜山方向",
+        "SpeedLimit": "50",
+        "Jurisdiction": "龜山分局",
+        "Function": "超速"
+      },
+      {
+        "No": "74",
+        "Location": "龜山區華亞三路近基亞二路前",
+        "Direction": "往大埔方向",
+        "SpeedLimit": "50",
+        "Jurisdiction": "龜山分局",
+        "Function": "超速"
+      },
+      {
+        "No": "75",
+        "Location": "龜山區華亞三路近文化二路口",
+        "Direction": "往長庚方向",
+        "SpeedLimit": "50",
+        "Jurisdiction": "龜山分局",
+        "Function": "超速"
+      },
+      {
+        "No": "76",
+        "Location": "龜山區文化一路與復興二路口",
+        "Direction": "往龜山方向",
+        "SpeedLimit": "60",
+        "Jurisdiction": "龜山分局",
+        "Function": "超速、闖紅燈、未依標誌標線號誌"
+      },
+      {
+        "No": "77",
+        "Location": "龜山區文化二路與文昌一街口",
+        "Direction": "往林口方向",
+        "SpeedLimit": "X",
+        "Jurisdiction": "龜山分局",
+        "Function": "闖紅燈、未依標誌標線號誌"
+      },
+      {
+        "No": "78",
+        "Location": "龜山區忠義路一段20.5K處",
+        "Direction": "雙向",
+        "SpeedLimit": "60",
+        "Jurisdiction": "龜山分局",
+        "Function": "超速"
+      },
+      {
+        "No": "79",
+        "Location": "龜山區萬壽路二段與忠孝街口前",
+        "Direction": "往北",
+        "SpeedLimit": "50",
+        "Jurisdiction": "龜山分局",
+        "Function": "超速"
+      },
+      {
+        "No": "80",
+        "Location": "龜山區萬壽路二段1262號前",
+        "Direction": "往南",
+        "SpeedLimit": "50",
+        "Jurisdiction": "龜山分局",
+        "Function": "超速"
+      },
+      {
+        "No": "81",
+        "Location": "龜山區萬壽路二段472號前",
+        "Direction": "往桃園方向",
+        "SpeedLimit": "50",
+        "Jurisdiction": "龜山分局",
+        "Function": "超速、闖紅燈、未依標誌標線號誌"
+      },
+      {
+        "No": "82",
+        "Location": "龍潭區福源路256號對面",
+        "Direction": "往龍潭市區方向",
+        "SpeedLimit": "40",
+        "Jurisdiction": "龍潭分局",
+        "Function": "超速"
+      },
+      {
+        "No": "83",
+        "Location": "龍潭區中正路三林段330號前",
+        "Direction": "往龍潭市區方向",
+        "SpeedLimit": "50",
+        "Jurisdiction": "龍潭分局",
+        "Function": "超速"
+      },
+      {
+        "No": "84",
+        "Location": "龍潭區龍源路大平段290號前",
+        "Direction": "往大溪方向",
+        "SpeedLimit": "60",
+        "Jurisdiction": "龍潭分局",
+        "Function": "超速"
+      },
+      {
+        "No": "85",
+        "Location": "龍潭區中正路三坑下坡路段(臺3乙線5K+120)",
+        "Direction": "往石門水庫方向",
+        "SpeedLimit": "60",
+        "Jurisdiction": "龍潭分局",
+        "Function": "超速"
+      },
+      {
+        "No": "86",
+        "Location": "龍潭區中興路九龍段104號前",
+        "Direction": "往大溪方向",
+        "SpeedLimit": "50",
+        "Jurisdiction": "龍潭分局",
+        "Function": "超速"
+      },
+      {
+        "No": "87",
+        "Location": "龍潭區中豐路台三線50.8K",
+        "Direction": "北上車道",
+        "SpeedLimit": "60",
+        "Jurisdiction": "龍潭分局",
+        "Function": "超速"
+      },
+      {
+        "No": "88",
+        "Location": "龍潭區上坪1-2號前",
+        "Direction": "往大溪方向",
+        "SpeedLimit": "60",
+        "Jurisdiction": "龍潭分局",
+        "Function": "超速"
+      },
+      {
+        "No": "89",
+        "Location": "龍潭區聖亭路236號春源鋼鐵旁",
+        "Direction": "往龍潭方向",
+        "SpeedLimit": "50",
+        "Jurisdiction": "龍潭分局",
+        "Function": "超速"
+      },
+      {
+        "No": "90",
+        "Location": "蘆竹區濱海路一段101號前",
+        "Direction": "雙向",
+        "SpeedLimit": "70",
+        "Jurisdiction": "蘆竹分局",
+        "Function": "超速"
+      },
+      {
+        "No": "91",
+        "Location": "蘆竹區仁愛路三段高鐵橋前",
+        "Direction": "往竹方向",
+        "SpeedLimit": "40",
+        "Jurisdiction": "蘆竹分局",
+        "Function": "超速"
+      },
+      {
+        "No": "92",
+        "Location": "蘆竹區富國路130號前",
+        "Direction": "往竹方向",
+        "SpeedLimit": "40",
+        "Jurisdiction": "蘆竹分局",
+        "Function": "超速"
+      },
+      {
+        "No": "93",
+        "Location": "蘆竹區大竹路109號前",
+        "Direction": "往桃園方向",
+        "SpeedLimit": "50",
+        "Jurisdiction": "蘆竹分局",
+        "Function": "超速"
+      },
+      {
+        "No": "94",
+        "Location": "蘆竹區文中路一段265巷前",
+        "Direction": "往桃園方向",
+        "SpeedLimit": "50",
+        "Jurisdiction": "蘆竹分局",
+        "Function": "超速"
+      },
+      {
+        "No": "95",
+        "Location": "蘆竹區富國路二段360號",
+        "Direction": "雙向",
+        "SpeedLimit": "50",
+        "Jurisdiction": "蘆竹分局",
+        "Function": "超速"
+      },
+      {
+        "No": "96",
+        "Location": "蘆竹區南青路與大華北街口(台31線往南崁方向)",
+        "Direction": "往北方向",
+        "SpeedLimit": "60",
+        "Jurisdiction": "竹分局",
+        "Function": "超速"
+      },
+      {
+        "No": "97",
+        "Location": "蘆竹區南青路(台31線)3K+150",
+        "Direction": "往南方向",
+        "SpeedLimit": "60",
+        "Jurisdiction": "蘆竹分局",
+        "Function": "超速"
+      },
+      {
+        "No": "98",
+        "Location": "蘆竹區山林路二段655號前",
+        "Direction": "往山腳方向",
+        "SpeedLimit": "40",
+        "Jurisdiction": "蘆竹分局",
+        "Function": "超速"
+      },
+      {
+        "No": "99",
+        "Location": "蘆竹區大竹北路386號旁",
+        "Direction": "往大園方向",
+        "SpeedLimit": "50",
+        "Jurisdiction": "蘆竹分局",
+        "Function": "超速"
+      },
+      {
+        "No": "100",
+        "Location": "蘆竹區八德一路與八德二路口",
+        "Direction": "往竹方向",
+        "SpeedLimit": "40",
+        "Jurisdiction": "竹分局",
+        "Function": "超速"
+      },
+      {
+        "No": "101",
+        "Location": "蘆竹區中正路8號前(南往北)",
+        "Direction": "往北",
+        "SpeedLimit": "50",
+        "Jurisdiction": "竹分局",
+        "Function": "超速"
+      },
+      {
+        "No": "102",
+        "Location": "蘆竹區蘆興南路408號",
+        "Direction": "往南崁方向",
+        "SpeedLimit": "50",
+        "Jurisdiction": "蘆竹分局",
+        "Function": "超速"
+      },
+      {
+        "No": "103",
+        "Location": "大園區國際路二段與中央路口",
+        "Direction": "北上車道",
+        "SpeedLimit": "70",
+        "Jurisdiction": "大園分局",
+        "Function": "超速"
+      },
+      {
+        "No": "104",
+        "Location": "大園區中正東路一段373號",
+        "Direction": "往大園方向",
+        "SpeedLimit": "50",
+        "Jurisdiction": "大園分局",
+        "Function": "超速"
+      },
+      {
+        "No": "105",
+        "Location": "大園區大海村1鄰7號(桃5線4.8k)",
+        "Direction": "往大圖方向",
+        "SpeedLimit": "50",
+        "Jurisdiction": "大分局",
+        "Function": "超速"
+      },
+      {
+        "No": "106",
+        "Location": "大園區和平西路一段447號前",
+        "Direction": "往大圖方向",
+        "SpeedLimit": "50",
+        "Jurisdiction": "大園分局",
+        "Function": "超速"
+      },
+      {
+        "No": "107",
+        "Location": "大園區高鐵北路二段與領航北路四段路口前",
+        "Direction": "高鐵方向",
+        "SpeedLimit": "X",
+        "Jurisdiction": "大園分局",
+        "Function": "闖紅燈、未依標誌標線號誌"
+      },
+      {
+        "No": "108",
+        "Location": "大園區中正東路與橫滴路口",
+        "Direction": "往國道二號方向",
+        "SpeedLimit": "50",
+        "Jurisdiction": "大園分局",
+        "Function": "超速、闖紅燈、未依標誌標線號誌"
+      },
+      {
+        "No": "109",
+        "Location": "大園區三民路一段(復興空廚前)",
+        "Direction": "往北",
+        "SpeedLimit": "50",
+        "Jurisdiction": "大園分局",
+        "Function": "超速"
+      },
+      {
+        "No": "110",
+        "Location": "大園區臺61線29.3K",
+        "Direction": "往南",
+        "SpeedLimit": "90",
+        "Jurisdiction": "大園分局",
+        "Function": "超速"
+      },
+      {
+        "No": "111",
+        "Location": "大園區臺61線29.5K",
+        "Direction": "往北",
+        "SpeedLimit": "90",
+        "Jurisdiction": "大園分局",
+        "Function": "超速"
+      },
+      {
+        "No": "112",
+        "Location": "大園區中正東路二段586號前",
+        "Direction": "往大園方向",
+        "SpeedLimit": "50",
+        "Jurisdiction": "大園分局",
+        "Function": "超速"
+      },
+      {
+        "No": "113",
+        "Location": "觀音區濱海路保生段277號前",
+        "Direction": "南下車道",
+        "SpeedLimit": "70",
+        "Jurisdiction": "大園分局",
+        "Function": "超速"
+      },
+      {
+        "No": "114",
+        "Location": "觀音區濱海路廣興段845號前",
+        "Direction": "台15線(南北雙向)",
+        "SpeedLimit": "70",
+        "Jurisdiction": "大園分局",
+        "Function": "超速"
+      },
+      {
+        "No": "115",
+        "Location": "觀音區大觀路一段80號前",
+        "Direction": "雙向",
+        "SpeedLimit": "50",
+        "Jurisdiction": "大園分局",
+        "Function": "超速"
+      },
+      {
+        "No": "116",
+        "Location": "觀音區中山路一段1399號旁",
+        "Direction": "往觀音方向",
+        "SpeedLimit": "60",
+        "Jurisdiction": "大園分局",
+        "Function": "超速"
+      },
+      {
+        "No": "117",
+        "Location": "觀音區月桃路三段256號前",
+        "Direction": "雙向",
+        "SpeedLimit": "50",
+        "Jurisdiction": "大園分局",
+        "Function": "超速"
+      },
+      {
+        "No": "118",
+        "Location": "新屋區中山西路三段62號前",
+        "Direction": "往永安漁港方向",
+        "SpeedLimit": "50",
+        "Jurisdiction": "楊梅分局",
+        "Function": "超速"
+      },
+      {
+        "No": "119",
+        "Location": "新屋區中山東路一段458號前",
+        "Direction": "往中壢方向",
+        "SpeedLimit": "50",
+        "Jurisdiction": "楊梅分局",
+        "Function": "超速"
+      },
+      {
+        "No": "120",
+        "Location": "新屋區台15線59K處",
+        "Direction": "往北",
+        "SpeedLimit": "70",
+        "Jurisdiction": "楊梅分局",
+        "Function": "超速"
+      },
+      {
+        "No": "121",
+        "Location": "新屋區台61線南下平面50.8K處",
+        "Direction": "往南",
+        "SpeedLimit": "50",
+        "Jurisdiction": "楊梅分局",
+        "Function": "超速"
+      },
+      {
+        "No": "122",
+        "Location": "楊梅區中山路與大成路口",
+        "Direction": "往北(埔心)方向",
+        "SpeedLimit": "X",
+        "Jurisdiction": "楊梅分局",
+        "Function": "闖紅燈、未依標誌標線號誌"
+      },
+      {
+        "No": "123",
+        "Location": "楊梅區梅獅路與文化街岔路口",
+        "Direction": "往楊梅方向",
+        "SpeedLimit": "X",
+        "Jurisdiction": "楊梅分局",
+        "Function": "闖紅燈、未依標誌標線號誌"
+      },
+      {
+        "No": "124",
+        "Location": "楊梅區中山南路台1線50.5k處",
+        "Direction": "往北",
+        "SpeedLimit": "60",
+        "Jurisdiction": "楊梅分局",
+        "Function": "超速"
+      }
+    ],
+    "multi_functional_intersection_enforcement": [
+      {
+        "No": "1",
+        "Location": "桃園區文中路與龍安街口",
+        "Direction": "往國際路方向",
+        "SpeedLimit": "50",
+        "Jurisdiction": "桃園分局",
+        "Function": "超速、闖紅燈、未依標誌標線號誌"
+      },
+      {
+        "No": "2",
+        "Location": "桃園區復興路83號前",
+        "Direction": "往民生路方向",
+        "SpeedLimit": "X",
+        "Jurisdiction": "桃園分局",
+        "Function": "公車停靠區違規(臨時)停車"
+      },
+      {
+        "No": "3",
+        "Location": "桃園區長壽路與成功路三段路口",
+        "Direction": "往東",
+        "SpeedLimit": "",
+        "Jurisdiction": "桃園分局",
+        "Function": "闖紅燈、未兩段式左轉、未依標誌標線號誌"
+      },
+      {
+        "No": "4",
+        "Location": "桃園區長壽路與成功路三段路口",
+        "Direction": "往西",
+        "SpeedLimit": "",
+        "Jurisdiction": "桃園分局",
+        "Function": "闖紅燈、占用機慢車停等區、未依標誌標線號誌"
+      },
+      {
+        "No": "5",
+        "Location": "桃園區成功路三段與長壽路口",
+        "Direction": "往南",
+        "SpeedLimit": "X",
+        "Jurisdiction": "桃園分局",
+        "Function": "闖紅燈、未依標誌標線號誌"
+      },
+      {
+        "No": "6",
+        "Location": "桃園區長壽路與三民路一段路口(行人穿越道線)",
+        "Direction": "往北",
+        "SpeedLimit": "X",
+        "Jurisdiction": "桃園分局",
+        "Function": "未停讓行人"
+      },
+      {
+        "No": "7",
+        "Location": "桃園區三民路一段與成功路二段路口",
+        "Direction": "往南",
+        "SpeedLimit": "X",
+        "Jurisdiction": "桃園分局",
+        "Function": "闖紅燈,未兩段式左轉,占用機慢車停等區、未依標誌標線號"
+      },
+      {
+        "No": "8",
+        "Location": "桃園區成功路二段與三民路口",
+        "Direction": "往來",
+        "SpeedLimit": "X",
+        "Jurisdiction": "桃園分局",
+        "Function": "闖紅燈、未依標誌標線號誌、未停讓行人、佔用機慢車停等區、未保持路口淨空、逆向行駛、違規迴轉"
+      },
+      {
+        "No": "9",
+        "Location": "桃園區三民路與長壽路口",
+        "Direction": "往北",
+        "SpeedLimit": "X",
+        "Jurisdiction": "桃園分局",
+        "Function": "闖紅燈、未依標誌標線號誌,違規迴轉"
+      },
+      {
+        "No": "10",
+        "Location": "桃園區國際路二段與大興西路三段路口",
+        "Direction": "雙向",
+        "SpeedLimit": "50",
+        "Jurisdiction": "桃園分局",
+        "Function": "超速(國際路上)、闖紅燈(含紅燈右轉及越線)、未依標誌標線號誌(跨越雙白線。違規轉彎及直行)"
+      },
+      {
+        "No": "11",
+        "Location": "桃園區復興路與民生路口",
+        "Direction": "雙向",
+        "SpeedLimit": "50",
+        "Jurisdiction": "桃園分局",
+        "Function": "超速(復興路上,往市府方向)、闖紅燈(含紅燈右轉及越線)、未停讓行人、未依標誌標線號誌(違規轉彎及直行)"
+      },
+      {
+        "No": "12",
+        "Location": "桃園區三民路二段與春日路口",
+        "Direction": "雙向",
+        "SpeedLimit": "50",
+        "Jurisdiction": "桃園分局",
+        "Function": "超速(三民路二段上)、闖紅燈(含紅燈右轉及越線)、未依標誌標線號誌(違規轉彎及直行)"
+      },
+      {
+        "No": "13",
+        "Location": "桃園區中山路與上海路口",
+        "Direction": "雙向",
+        "SpeedLimit": "50",
+        "Jurisdiction": "桃園分局",
+        "Function": "超速(中山路941號前,往市府方向)、闖紅燈(含紅燈右轉及越線)、未停讓行人、未依標誌標線號誌(違規轉彎及直行)"
+      },
+      {
+        "No": "14",
+        "Location": "桃園區三民路二段與民生路口",
+        "Direction": "雙向",
+        "SpeedLimit": "50",
+        "Jurisdiction": "桃園分局",
+        "Function": "超速(三民路二段上)、未停讓行人、闖紅燈(含紅燈右轉越線)、未依標誌標線號誌(違規轉彎及直行)"
+      },
+      {
+        "No": "15",
+        "Location": "桃園區春日路與民充東路口",
+        "Direction": "雙向",
+        "SpeedLimit": "50",
+        "Jurisdiction": "桃園分局",
+        "Function": "超速(春日路上,往經國路方向)、闖紅燈(含紅燈右轉及越線)、未依標誌標線號誌(機車未依規定左轉、違規轉彎及直行)"
+      },
+      {
+        "No": "16",
+        "Location": "桃園區三民路三段與永安路口",
+        "Direction": "雙向",
+        "SpeedLimit": "50",
+        "Jurisdiction": "桃園分局",
+        "Function": "超速(三民路三段上,往龜山)、闖紅燈(含紅燈右轉及越線)、未依標誌標線號誌(違規轉彎及直行)"
+      },
+      {
+        "No": "17",
+        "Location": "桃園區縣府路與中山路口",
+        "Direction": "雙向",
+        "SpeedLimit": "50",
+        "Jurisdiction": "桃園分局",
+        "Function": "超速(中山路上,往桃園車站方向)、未停讓行人、闖紅燈(含紅燈右轉及越線)、未依標誌標線號誌(違規左轉及右轉)"
+      },
+      {
+        "No": "18",
+        "Location": "桃園區復興路與民族路口",
+        "Direction": "雙向",
+        "SpeedLimit": "50",
+        "Jurisdiction": "桃園分局",
+        "Function": "超速(復興路上,往中壢)、闖紅燈(含紅燈右轉及越線)、未停讓行人、未依標誌標線號誌(違規左轉及右轉)"
+      },
+      {
+        "No": "19",
+        "Location": "桃園區復興路與中正路口",
+        "Direction": "雙向",
+        "SpeedLimit": "50",
+        "Jurisdiction": "桃園分局",
+        "Function": "超速(復興路上,往北)、未停讓行人"
+      },
+      {
+        "No": "20",
+        "Location": "桃園區介壽路與三民路三段路口",
+        "Direction": "雙向",
+        "SpeedLimit": "30",
+        "Jurisdiction": "桃園分局",
+        "Function": "超速(介壽路上,往北)、闖紅燈(含紅燈右轉及越線)、未依標誌標線號誌(跨越雙白線)"
+      },
+      {
+        "No": "21",
+        "Location": "中壢區中華路二段與中園路(忠義路)(西往東)",
+        "Direction": "往來",
+        "SpeedLimit": "X",
+        "Jurisdiction": "中壢分局",
+        "Function": "闖紅燈、未依標誌標線號誌"
+      },
+      {
+        "No": "22",
+        "Location": "中壢區中華路二段與中園路(忠義路)(東往西)",
+        "Direction": "往西",
+        "SpeedLimit": "X",
+        "Jurisdiction": "中壢分局",
+        "Function": "闖紅燈、未依標誌標線號誌"
+      },
+      {
+        "No": "23",
+        "Location": "中壢區中華路與自強一路口",
+        "Direction": "往桃園方向",
+        "SpeedLimit": "50",
+        "Jurisdiction": "中壢分局",
+        "Function": "超速、闖紅燈、未依標誌標線號誌"
+      },
+      {
+        "No": "24",
+        "Location": "中壢區延平路與中美路",
+        "Direction": "雙向",
+        "SpeedLimit": "50",
+        "Jurisdiction": "中壢分局",
+        "Function": "超速(延平路368號對面,往桃園方向)、闖紅燈(含紅燈右轉及越線)、未依標誌標線號誌(違規轉彎)"
+      },
+      {
+        "No": "25",
+        "Location": "中壢區中華路一段與成功路口",
+        "Direction": "雙向",
+        "SpeedLimit": "50",
+        "Jurisdiction": "中壢分局",
+        "Function": "超速(中華路一段169號前,往桃園方向)、闖紅燈(含紅燈右轉及越線)、未依標誌標線號誌(違規轉彎,機車未依兩段式左轉)"
+      },
+      {
+        "No": "26",
+        "Location": "中壢區環中東路與普忠路口",
+        "Direction": "雙向",
+        "SpeedLimit": "50",
+        "Jurisdiction": "中壢分局",
+        "Function": "超速(環中東路606之16號前,往平鎮方向)、闖紅燈(含紅燈右轉及越線)、未依標誌標線號誌(違規轉彎)"
+      },
+      {
+        "No": "27",
+        "Location": "中壢區中山東路、中北路口",
+        "Direction": "雙向",
+        "SpeedLimit": "50",
+        "Jurisdiction": "中壢分局",
+        "Function": "超速(中北路二段上)、未停讓行人、未依標誌標線號誌(違規左轉)"
+      },
+      {
+        "No": "28",
+        "Location": "中壢區高鐵北路與青埔路",
+        "Direction": "雙向",
+        "SpeedLimit": "50",
+        "Jurisdiction": "中壢分局",
+        "Function": "超速(高鐵北路一段上)、闖紅燈(含紅燈右轉及越線)、未依標誌標線號誌(違規直行及左轉,跨越雙白線)"
+      },
+      {
+        "No": "29",
+        "Location": "楊梅區楊新路與大成路口",
+        "Direction": "路口轉角處",
+        "SpeedLimit": "X",
+        "Jurisdiction": "楊梅分局",
+        "Function": "違規(臨時)停車"
+      },
+      {
+        "No": "30",
+        "Location": "楊梅區中山北路進國道一號上匝道口",
+        "Direction": "往埔心方向",
+        "SpeedLimit": "X",
+        "Jurisdiction": "楊梅分局",
+        "Function": "違規跨越雙白線行駛"
+      },
+      {
+        "No": "31",
+        "Location": "楊梅區中山北路二段與裕成路口(東往西)",
+        "Direction": "往西",
+        "SpeedLimit": "X",
+        "Jurisdiction": "楊梅分局",
+        "Function": "闖紅燈、未依標誌標線號誌"
+      },
+      {
+        "No": "32",
+        "Location": "楊梅區中山北路二段與裕成路口(西往東)",
+        "Direction": "",
+        "SpeedLimit": "50",
+        "Jurisdiction": "楊梅分局",
+        "Function": "超速、闖紅燈、未依標誌標線號誌"
+      },
+      {
+        "No": "33",
+        "Location": "楊梅區中山北路二段與格成路口(南往北)",
+        "Direction": "往北",
+        "SpeedLimit": "X",
+        "Jurisdiction": "楊梅分局",
+        "Function": "闖紅燈、未依標誌標線號誌"
+      },
+      {
+        "No": "34",
+        "Location": "楊梅區中山北路二段與梅獅路一段口",
+        "Direction": "雙向",
+        "SpeedLimit": "50",
+        "Jurisdiction": "楊梅分局",
+        "Function": "超速(中山北路二段上,往平鎮方向)、闖紅燈(含紅燈右轉及越線)、未依標誌標線號誌(違規轉彎)、跨越雙白線"
+      },
+      {
+        "No": "35",
+        "Location": "楊梅區高鐵南路八段與民有路一段口",
+        "Direction": "雙向",
+        "SpeedLimit": "70",
+        "Jurisdiction": "楊梅分局",
+        "Function": "超速(高鐵南路八段上)、闖紅燈(含紅燈右轉及越線)、未依標誌標線號誌(違規轉彎,機車未依兩段式左轉)"
+      },
+      {
+        "No": "36",
+        "Location": "新屋區西濱路永安段與中山西路三段路口",
+        "Direction": "雙向",
+        "SpeedLimit": "50",
+        "Jurisdiction": "楊梅分局",
+        "Function": "超速(西濱路上,往新豐方向)、闖紅燈(含紅燈右轉及越線)"
+      },
+      {
+        "No": "37",
+        "Location": "新屋區高鐵南路六段與快速路六段",
+        "Direction": "雙向",
+        "SpeedLimit": "50",
+        "Jurisdiction": "楊梅分局",
+        "Function": "超速(高鐵南路六段上)、闖紅燈(含紅燈右轉及越線)、未依標誌標線號誌(違規轉彎)"
+      },
+      {
+        "No": "38",
+        "Location": "新屋區台66 與新文路口",
+        "Direction": "雙向",
+        "SpeedLimit": "50",
+        "Jurisdiction": "楊梅分局",
+        "Function": "超速(新文路上)、闖紅燈(含紅燈右轉及越線)"
+      },
+      {
+        "No": "39",
+        "Location": "新屋區文化路二段與深圳路口",
+        "Direction": "雙向",
+        "SpeedLimit": "70",
+        "Jurisdiction": "楊梅分局",
+        "Function": "超速(文化路二段上)、闖紅燈(含紅燈右轉及越線)"
+      },
+      {
+        "No": "40",
+        "Location": "大園區中正東路三段與青昇路(南往北)",
+        "Direction": "往北",
+        "SpeedLimit": "50",
+        "Jurisdiction": "大園分局",
+        "Function": "超速、闖紅燈、未兩段式左轉,未依標誌標線號誌"
+      },
+      {
+        "No": "41",
+        "Location": "大園區中正東路三段與青昇路(北往南)",
+        "Direction": "往南",
+        "SpeedLimit": "X",
+        "Jurisdiction": "大園分局",
+        "Function": "闖紅燈、未依標誌標線號誌"
+      },
+      {
+        "No": "42",
+        "Location": "大園區西濱路二段與民生路口",
+        "Direction": "雙向",
+        "SpeedLimit": "50",
+        "Jurisdiction": "大園分局",
+        "Function": "超速(西濱路二段上,往觀音方向)、闖紅燈(含紅燈右轉及越線)、未依標誌標線號誌(違規轉彎)"
+      },
+      {
+        "No": "43",
+        "Location": "大園區西濱路與中央北路",
+        "Direction": "雙向",
+        "SpeedLimit": "50",
+        "Jurisdiction": "大園分局",
+        "Function": "超速(西濱路上)、闖紅燈(含紅燈右轉及越線)"
+      },
+      {
+        "No": "44",
+        "Location": "大園區高鐵北路三段與中正東路二段口",
+        "Direction": "雙向",
+        "SpeedLimit": "50",
+        "Jurisdiction": "大園分局",
+        "Function": "超速(台31線近6K處、往高鐵方向)、闖紅燈(含紅燈右轉及越線)、未依標誌標線號誌(慢車道駛入內側車道)"
+      },
+      {
+        "No": "45",
+        "Location": "觀音區濱海路(台15線)與文化路口",
+        "Direction": "雙向",
+        "SpeedLimit": "70",
+        "Jurisdiction": "大分局",
+        "Function": "超速(濱海路廣興段上)、闖紅燈(含紅燈右轉及越線)、未依標誌標線號誌(違規轉彎及直行)"
+      },
+      {
+        "No": "46",
+        "Location": "大溪區台3線、台4線與大營路口",
+        "Direction": "雙向",
+        "SpeedLimit": "50",
+        "Jurisdiction": "大溪分局",
+        "Function": "闖紅燈(含紅燈右轉及越線)、未依標誌標線號誌(違規轉彎)"
+      },
+      {
+        "No": "47",
+        "Location": "大溪區台7乙線8.3K處",
+        "Direction": "雙向",
+        "SpeedLimit": "40",
+        "Jurisdiction": "大溪分局",
+        "Function": "超速(台7乙線上)、違規迴轉"
+      },
+      {
+        "No": "48",
+        "Location": "復興區桃118縣道52.4K處",
+        "Direction": "雙向",
+        "SpeedLimit": "30",
+        "Jurisdiction": "大溪分局",
+        "Function": "超速(羅馬公路上)"
+      },
+      {
+        "No": "49",
+        "Location": "平鎮區中豐路一段166號前",
+        "Direction": "往龍潭方向",
+        "SpeedLimit": "50",
+        "Jurisdiction": "平鎮分局",
+        "Function": "超速、闖紅燈。未依標誌標線號誌"
+      },
+      {
+        "No": "50",
+        "Location": "平鎮區民族路二段175至209號前路段",
+        "Direction": "往台1線方向",
+        "SpeedLimit": "X",
+        "Jurisdiction": "平鎮分局",
+        "Function": "違規(臨時)停車"
+      },
+      {
+        "No": "51",
+        "Location": "平鎮區中豐路南勢一段與中豐路一段342巷口(南往北)",
+        "Direction": "往北",
+        "SpeedLimit": "X",
+        "Jurisdiction": "平鎮分局",
+        "Function": "闖紅燈、未依標誌標線號誌"
+      },
+      {
+        "No": "52",
+        "Location": "平鎮區中豐路南勢一段2號前(北往南)",
+        "Direction": "往南",
+        "SpeedLimit": "X",
+        "Jurisdiction": "平鎮分局",
+        "Function": "闖紅燈、未依標誌標線號誌"
+      },
+      {
+        "No": "53",
+        "Location": "平鎮區中豐路與延平路一段口",
+        "Direction": "雙向",
+        "SpeedLimit": "40",
+        "Jurisdiction": "平鎮分局",
+        "Function": "超速(中豐路上,往平鎮方向)、闖紅燈(含紅燈右轉及越線)、未依標誌標線號誌(違規轉彎)"
+      },
+      {
+        "No": "54",
+        "Location": "平鎮區中豐路一段與快速路三段口",
+        "Direction": "雙向",
+        "SpeedLimit": "50",
+        "Jurisdiction": "平鎮分局",
+        "Function": "超速(快速路三段上)、闖紅燈(含紅燈右轉及越線)、未依標誌標線號誌(跨越雙白線)"
+      },
+      {
+        "No": "55",
+        "Location": "平鎮區中豐路南勢二段與三興路口",
+        "Direction": "雙向",
+        "SpeedLimit": "50",
+        "Jurisdiction": "平鎮分局",
+        "Function": "超速(中豐路莊敬段上)、闖紅燈(含紅燈右轉及越線)"
+      },
+      {
+        "No": "56",
+        "Location": "平鎮區金陵路與快速路口",
+        "Direction": "雙向",
+        "SpeedLimit": "50",
+        "Jurisdiction": "平鎮分局",
+        "Function": "超速(快速路一段上)、闖紅燈(含紅燈右轉及越線)、未依標誌標線號誌(時段性禁止左轉,跨越雙白線)"
+      },
+      {
+        "No": "57",
+        "Location": "龜山區萬壽路二段與振興路口(西往東)",
+        "Direction": "往東",
+        "SpeedLimit": "50",
+        "Jurisdiction": "龜山分局",
+        "Function": "超速、闖紅燈、未依標誌標線號誌"
+      },
+      {
+        "No": "58",
+        "Location": "龜山區萬壽路二段與振興路口(東往西)",
+        "Direction": "往西",
+        "SpeedLimit": "X",
+        "Jurisdiction": "龜山分局",
+        "Function": "未停讓行人"
+      },
+      {
+        "No": "59",
+        "Location": "龜山區復興一路長庚醫院前",
+        "Direction": "往文化二路方向",
+        "SpeedLimit": "X",
+        "Jurisdiction": "龜山分局",
+        "Function": "違規(臨時)停車"
+      },
+      {
+        "No": "60",
+        "Location": "龜山區中正路與萬壽路一段口",
+        "Direction": "雙向",
+        "SpeedLimit": "50",
+        "Jurisdiction": "龜山分局",
+        "Function": "超速(萬壽路一段161號,往新莊方向)、未停讓行人"
+      },
+      {
+        "No": "61",
+        "Location": "龜山區振興路與西勢湖路口",
+        "Direction": "雙向",
+        "SpeedLimit": "50",
+        "Jurisdiction": "龜山分局",
+        "Function": "超速(振興路上)、闖紅燈(含紅燈右轉及越線)、未依標誌標線號誌(跨越雙白線)"
+      },
+      {
+        "No": "62",
+        "Location": "龜山區復興一路與文化二路口",
+        "Direction": "雙向",
+        "SpeedLimit": "50",
+        "Jurisdiction": "龜山分局",
+        "Function": "超速(復興一路上)、未停讓行人、未依標誌標線號誌(違規直行)"
+      },
+      {
+        "No": "63",
+        "Location": "龜山區文化一路與文青路口",
+        "Direction": "雙向",
+        "SpeedLimit": "60",
+        "Jurisdiction": "龜山分局",
+        "Function": "超速(文化一路上)、未停讓行人、未依標誌標線號誌(違規左轉、跨越雙白線)"
+      },
+      {
+        "No": "64",
+        "Location": "八德區福德一路與和強路口(東往西)",
+        "Direction": "往西",
+        "SpeedLimit": "X",
+        "Jurisdiction": "八德分局",
+        "Function": "闖紅燈、未依標誌標線號誌"
+      },
+      {
+        "No": "65",
+        "Location": "八德區福德一路與國道2號西向匝道入口",
+        "Direction": "國道2號西向匝道入口",
+        "SpeedLimit": "50",
+        "Jurisdiction": "八德分局",
+        "Function": "闖紅燈,未依標誌標線號誌"
+      },
+      {
+        "No": "66",
+        "Location": "八德區建德路與豐德路口",
+        "Direction": "雙向",
+        "SpeedLimit": "50",
+        "Jurisdiction": "八德分局",
+        "Function": "超速(八德區建德路92號前,往興豐路方向)、闖紅燈(含紅燈右轉及越線)、機車行駛人行道(八德區建德路上(中正二路至豐路段)"
+      },
+      {
+        "No": "67",
+        "Location": "八德區中華路與永豐路口",
+        "Direction": "雙向",
+        "SpeedLimit": "50",
+        "Jurisdiction": "八德分局",
+        "Function": "超速(中華路544號,往中壢方向)、闖紅燈(含紅燈右轉及越線)、未保持路口淨空、未依標誌標線號誌(機車未依兩段式左轉,違規轉彎)"
+      },
+      {
+        "No": "68",
+        "Location": "八德區中華路與茄苳路口",
+        "Direction": "雙向",
+        "SpeedLimit": "50",
+        "Jurisdiction": "八德分局",
+        "Function": "超速(中華路上)、闖紅燈(含紅燈右轉及越線)、未依標誌標線號誌(違規左轉,機車未依兩段式左轉)"
+      },
+      {
+        "No": "69",
+        "Location": "八德區新興路與廣興路口",
+        "Direction": "雙向",
+        "SpeedLimit": "50",
+        "Jurisdiction": "八德分局",
+        "Function": "超速(廣興路上)、闖紅燈(含紅燈右轉及越線)"
+      },
+      {
+        "No": "70",
+        "Location": "八德區長興路與崁頂路口",
+        "Direction": "雙向",
+        "SpeedLimit": "50",
+        "Jurisdiction": "八德分局",
+        "Function": "超速(頂路上,往桃園)、闖紅燈(含紅燈右轉及越線)、未依標誌標線號誌(違規左轉及直行)"
+      },
+      {
+        "No": "71",
+        "Location": "八德區建德路與長興路口",
+        "Direction": "雙向",
+        "SpeedLimit": "50",
+        "Jurisdiction": "八德分局",
+        "Function": "超速(長興路上,往八德)、闖紅燈(含紅燈右轉及越線)、未依標誌標線號誌(違規左轉及直行)、汽機車行駛人行道(建德公園)"
+      },
+      {
+        "No": "72",
+        "Location": "八德區介壽路二段與興豐路口",
+        "Direction": "雙向",
+        "SpeedLimit": "50",
+        "Jurisdiction": "八德分局",
+        "Function": "超速(介壽路二段上,往桃園)、闖紅燈(含紅燈右轉及越線)、未停讓行人、未依標誌標線號誌(違規左轉及直行)"
+      },
+      {
+        "No": "73",
+        "Location": "八德區和平路638號(大安國小前)",
+        "Direction": "交流道方向(西往東)",
+        "SpeedLimit": "40",
+        "Jurisdiction": "八德分局",
+        "Function": "超速(和平路552號旁,雙向)、闖紅燈(含右轉及越線)、未保持路口淨空,未停讓行人"
+      },
+      {
+        "No": "74",
+        "Location": "龍潭區大昌路二段與五福街口",
+        "Direction": "雙向",
+        "SpeedLimit": "50",
+        "Jurisdiction": "龍潭分局",
+        "Function": "超速(大昌路二段145-1號前)、闖紅燈(含紅燈右轉及越線)、未依標誌標線號誌(違規轉彎)"
+      },
+      {
+        "No": "75",
+        "Location": "蘆竹區國門陸橋下橋號誌管制處置往國道一號南下匝道處",
+        "Direction": "往蘆竹方向",
+        "SpeedLimit": "X",
+        "Jurisdiction": "竹分局",
+        "Function": "未依標誌標線號誌"
+      },
+      {
+        "No": "76",
+        "Location": "蘆竹區中正路與榮興路口",
+        "Direction": "往蘆竹方向",
+        "SpeedLimit": "",
+        "Jurisdiction": "竹分局",
+        "Function": "違規迴轉"
+      },
+      {
+        "No": "77",
+        "Location": "蘆竹區國道一號南下匝道口與新南路一段交界處",
+        "Direction": "往桃園方向",
+        "SpeedLimit": "X",
+        "Jurisdiction": "竹分局",
+        "Function": "違規迴轉"
+      }
+    ],
+    "section_average_speed_detection": [
+      {
+        "No": "1",
+        "Location": "台61桃園段41.5K至46.8K",
+        "Direction": "北向",
+        "SpeedLimit": "90",
+        "Function": "超速",
+        "DetectionLength": "5.265公尺"
+      },
+      {
+        "No": "2",
+        "Location": "台61桃園段41.6K至46.9K",
+        "Direction": "南向",
+        "SpeedLimit": "90",
+        "Function": "超速",
+        "DetectionLength": "5,273公尺"
+      },
+      {
+        "No": "3",
+        "Location": "龜山區萬壽路一段18.9K至20K(往南)",
+        "Direction": "往龜山",
+        "SpeedLimit": "50",
+        "Function": "超速",
+        "DetectionLength": "1,145.06公尺"
+      },
+      {
+        "No": "4",
+        "Location": "龜山區萬壽路一段18.4K至19.5K(往北)",
+        "Direction": "往桃園",
+        "SpeedLimit": "50",
+        "Function": "超速",
+        "DetectionLength": "1,145.06公尺"
+      }
+    ],
+    "leased_multi_functional_enforcement": [
+      {
+        "No": "1",
+        "Location": "桃園區三民路三段與復興路口",
+        "Direction": "三民路三段上 (雙向)",
+        "Function": "闖紅燈、未依標誌標線號誌行駛"
+      },
+      {
+        "No": "2",
+        "Location": "桃園區桃鶯路與大智路口",
+        "Direction": "桃鶯路上 (雙向)",
+        "Function": "闖紅燈、未依標誌標線號誌行駛"
+      },
+      {
+        "No": "3",
+        "Location": "桃園區三民路三段與中正路口",
+        "Direction": "三民路三段上 (雙向)",
+        "Function": "闖紅燈、未依標誌標線號誌行駛"
+      },
+      {
+        "No": "4",
+        "Location": "桃園區國際路二段與文中路口",
+        "Direction": "國際路二段上 (雙向)",
+        "Function": "闖紅燈,未依標誌標線號誌行駛"
+      },
+      {
+        "No": "5",
+        "Location": "桃園區春日路與大興路口",
+        "Direction": "春日路上 (雙向)",
+        "Function": "未停讓行人"
+      },
+      {
+        "No": "6",
+        "Location": "桃園區大有路與三元街口",
+        "Direction": "大有路上 (雙向)",
+        "Function": "闖紅燈,未依標誌標線號誌行駛"
+      },
+      {
+        "No": "7",
+        "Location": "桃園區永安路與慈文路口",
+        "Direction": "慈文路上 (雙向)",
+        "Function": "闖紅燈,未依標誌標線號誌行駛"
+      },
+      {
+        "No": "8",
+        "Location": "桃園區中正路與中山路口",
+        "Direction": "中山路上 (雙向)",
+        "Function": "闖紅燈、未依標誌標線號誌行駛"
+      },
+      {
+        "No": "9",
+        "Location": "桃園區中山路與中平路口",
+        "Direction": "中山路上 (雙向)",
+        "Function": "未停讓行人"
+      },
+      {
+        "No": "10",
+        "Location": "桃園區永安路與富國路口",
+        "Direction": "永安路上 (雙向)",
+        "Function": "闖紅燈,未依標誌標線號誌行駛"
+      },
+      {
+        "No": "11",
+        "Location": "桃園區介壽路與建國路口",
+        "Direction": "介壽路上 (雙向)",
+        "Function": "闖紅燈、未依標誌標線號誌行駛"
+      },
+      {
+        "No": "12",
+        "Location": "桃園區中山路與守法路口",
+        "Direction": "中山路上 (雙向)",
+        "Function": "闖紅燈,未依標誌標線號誌行駛"
+      },
+      {
+        "No": "13",
+        "Location": "桃園區三民路三段與建國路口",
+        "Direction": "三民路上 (雙向)",
+        "Function": "闖紅燈、未依標誌標線號誌行駛"
+      },
+      {
+        "No": "14",
+        "Location": "桃園區經國路與南平路口",
+        "Direction": "經國路上 (雙向)",
+        "Function": "未停讓行人"
+      },
+      {
+        "No": "15",
+        "Location": "桃園區復興路與民權路口",
+        "Direction": "復興路上 (雙向)",
+        "Function": "未停讓行人"
+      },
+      {
+        "No": "16",
+        "Location": "桃園區中正路與新生路口",
+        "Direction": "中正路上 (雙向)",
+        "Function": "未停讓行人"
+      },
+      {
+        "No": "17",
+        "Location": "桃園區民生路與慈文路口",
+        "Direction": "民生路上 (雙向)",
+        "Function": "未停讓行人"
+      },
+      {
+        "No": "18",
+        "Location": "桃園區國際路一段與宏昌八街口",
+        "Direction": "國際路一段上 (雙向)",
+        "Function": "未停讓行人"
+      },
+      {
+        "No": "19",
+        "Location": "桃園區大業路一段與民光東路口",
+        "Direction": "大業路一段上 (雙向)",
+        "Function": "未停讓行人"
+      },
+      {
+        "No": "20",
+        "Location": "桃園區三民路一段與自強路口",
+        "Direction": "三民路一段土 (雙向)",
+        "Function": "未停讓行人"
+      },
+      {
+        "No": "21",
+        "Location": "桃園區中正路與大同路口",
+        "Direction": "長壽街上 (雙向)",
+        "Function": "未停讓行人"
+      },
+      {
+        "No": "22",
+        "Location": "桃園區中正路與同德十一街口",
+        "Direction": "中正路上 (雙向)",
+        "Function": "未停讓行人"
+      },
+      {
+        "No": "43",
+        "Location": "中壢區延平路與元化路口",
+        "Direction": "延平路上 (雙向)",
+        "Function": "未停讓行人"
+      },
+      {
+        "No": "44",
+        "Location": "中壢區中山路與元化路口",
+        "Direction": "中山路上 (雙向)",
+        "Function": "闖紅燈、未依標誌標線號誌行駛"
+      },
+      {
+        "No": "45",
+        "Location": "中壢區中華路二段與育樂路口",
+        "Direction": "中華路二段上 (雙向)",
+        "Function": "闖紅燈,未依標誌標線號誌行駛"
+      },
+      {
+        "No": "46",
+        "Location": "中壢區高鐵南路三段與聖德路一段",
+        "Direction": "高鐵南路三段上 (雙向)",
+        "Function": "闖紅燈、未依標誌標線號誌行駛"
+      },
+      {
+        "No": "47",
+        "Location": "中壢區高鐵南路五段與福達路一段",
+        "Direction": "高鐵南路五段上 (雙向)",
+        "Function": "闖紅燈、未依標誌標線號誌行駛"
+      },
+      {
+        "No": "48",
+        "Location": "中壢區延平路與中山路口",
+        "Direction": "中山路上 (雙向)",
+        "Function": "未停讓行人"
+      },
+      {
+        "No": "49",
+        "Location": "中壢區新中北路與新中一街、新中二街口",
+        "Direction": "新中二街上 (雙向)",
+        "Function": "未停讓行人"
+      },
+      {
+        "No": "50",
+        "Location": "中壢區中山路與新明路口",
+        "Direction": "中山路上 (雙向)",
+        "Function": "未停讓行人"
+      },
+      {
+        "No": "51",
+        "Location": "中壢區中山東路二段與日新路口",
+        "Direction": "日新路上 (雙向)",
+        "Function": "未停讓行人"
+      },
+      {
+        "No": "52",
+        "Location": "中壢區中正路與民權路口",
+        "Direction": "民權路上 (雙向)",
+        "Function": "未停讓行人"
+      },
+      {
+        "No": "82",
+        "Location": "龜山區山鶯路與建國東路口",
+        "Direction": "山鶯路上 (雙向)",
+        "Function": "未停讓行人"
+      },
+      {
+        "No": "83",
+        "Location": "龜山區自強東路與自強東路175巷口",
+        "Direction": "自強東路上 (雙向)",
+        "Function": "闖紅燈"
+      },
+      {
+        "No": "84",
+        "Location": "龜山區文明路(復興一路)與文化一路口",
+        "Direction": "文化一路上 (雙向)",
+        "Function": "未停讓行人"
+      },
+      {
+        "No": "85",
+        "Location": "八德區中華路與裕和路口",
+        "Direction": "中華路上 (雙向)",
+        "Function": "未停讓行人"
+      },
+      {
+        "No": "86",
+        "Location": "八德區天祥街與國道二號橋下道路",
+        "Direction": "國道2號橋下 (雙向)",
+        "Function": "未停讓行人"
+      },
+      {
+        "No": "87",
+        "Location": "龍潭區中豐路與龍平路口",
+        "Direction": "中豐路上 (雙向)",
+        "Function": "路口未淨空"
+      },
+      {
+        "No": "88",
+        "Location": "龍潭區中興路與武漢路口",
+        "Direction": "中興路上 (雙向)",
+        "Function": "闖紅燈、未依標誌標線號誌行駛"
+      },
+      {
+        "No": "89",
+        "Location": "龍潭區中豐路與聖亭路口",
+        "Direction": "中豐路上 (雙向)",
+        "Function": "闖紅燈"
+      },
+      {
+        "No": "90",
+        "Location": "龍潭區中豐路高平段與龍源路口",
+        "Direction": "中豐路高平段上 (雙向)",
+        "Function": "闖紅燈,未依標誌標線號誌行駛"
+      },
+      {
+        "No": "91",
+        "Location": "蘆竹區大竹路與中興路口",
+        "Direction": "大竹路上 (雙向)",
+        "Function": "闖紅燈、未依標誌標線號誌行駛"
+      },
+      {
+        "No": "92",
+        "Location": "蘆竹區南崁路二段與南工路口",
+        "Direction": "南崁路上 (雙向)",
+        "Function": "闖紅燈、未依標誌標線號誌行駛"
+      },
+      {
+        "No": "93",
+        "Location": "蘆竹區中正路與南山路一段路口",
+        "Direction": "南山路上 (雙向)",
+        "Function": "闖紅燈、未依標誌標線號誌行駛"
+      },
+      {
+        "No": "94",
+        "Location": "蘆竹區中正路與南山路二段路口",
+        "Direction": "南山路上 (雙向)",
+        "Function": "闖紅燈、未依標誌標線號誌行駛"
+      },
+      {
+        "No": "95",
+        "Location": "蘆竹區南山路二段與南工路口",
+        "Direction": "南工路上 (雙向)",
+        "Function": "闖紅燈、未依標誌標線號誌行駛"
+      },
+      {
+        "No": "96",
+        "Location": "蘆竹區中正路與南竹路口",
+        "Direction": "南竹路上 (雙向)",
+        "Function": "闖紅燈、未依標誌標線號誌行駛"
+      },
+      {
+        "No": "97",
+        "Location": "蘆竹區南竹路與奉化路口",
+        "Direction": "奉化路上 (雙向)",
+        "Function": "闖紅燈、未依標誌標線號誌行駛"
+      },
+      {
+        "No": "98",
+        "Location": "蘆竹區南竹路與南昌路口",
+        "Direction": "南昌路上 (雙向)",
+        "Function": "闖紅燈、未依標誌標線號誌行駛"
+      },
+      {
+        "No": "99",
+        "Location": "蘆竹區南竹路與南順街口",
+        "Direction": "南順街上 (雙向)",
+        "Function": "闖紅燈、未依標誌標線號誌行駛"
+      },
+      {
+        "No": "100",
+        "Location": "蘆竹區長安路二段與南順四街口",
+        "Direction": "長安路二段上 (雙向)",
+        "Function": "闖紅燈、未依標誌標線號誌行駛"
+      }
+    ],
+    "mobile_scientific_instrument_equipment": [
+      {
+        "No": "1",
+        "LocationOrRoadSection": "大興西路三段與大吉街口(大興西路慢車道)",
+        "Direction": "往桃園市區方向",
+        "SpeedLimit": "40",
+        "Area": "桃園區",
+        "EnforcementItem": "超速"
+      },
+      {
+        "No": "2",
+        "LocationOrRoadSection": "大興西路三段230號旁(大興西路慢車道)",
+        "Direction": "往國二交流道方向",
+        "SpeedLimit": "40",
+        "Area": "桃園區",
+        "EnforcementItem": "超速"
+      },
+      {
+        "No": "3",
+        "LocationOrRoadSection": "中山路1310號",
+        "Direction": "往中壢方向",
+        "SpeedLimit": "50",
+        "Area": "桃園區",
+        "EnforcementItem": "超速"
+      },
+      {
+        "No": "4",
+        "LocationOrRoadSection": "中山路1496巷前",
+        "Direction": "往中壢方向",
+        "SpeedLimit": "50",
+        "Area": "桃園區",
+        "EnforcementItem": "超速"
+      },
+      {
+        "No": "5",
+        "LocationOrRoadSection": "永安路與永安路1143巷口",
+        "Direction": "往桃園市區方向",
+        "SpeedLimit": "50",
+        "Area": "桃園區",
+        "EnforcementItem": "超速"
+      },
+      {
+        "No": "6",
+        "LocationOrRoadSection": "永安路國二橋下",
+        "Direction": "往蘆竹區方向",
+        "SpeedLimit": "50",
+        "Area": "桃園區",
+        "EnforcementItem": "超速"
+      },
+      {
+        "No": "7",
+        "LocationOrRoadSection": "長壽路台一線23.6公里處",
+        "Direction": "往桃園市區方向",
+        "SpeedLimit": "50",
+        "Area": "桃園區",
+        "EnforcementItem": "超速"
+      },
+      {
+        "No": "8",
+        "LocationOrRoadSection": "春日路386號",
+        "Direction": "往蘆竹區方向",
+        "SpeedLimit": "50",
+        "Area": "桃園區",
+        "EnforcementItem": "超速"
+      },
+      {
+        "No": "9",
+        "LocationOrRoadSection": "經國路段(大興西路至慈文路間)",
+        "Direction": "雙向",
+        "SpeedLimit": "60",
+        "Area": "桃園區",
+        "EnforcementItem": "超速"
+      },
+      {
+        "No": "10",
+        "LocationOrRoadSection": "龍祥街路段",
+        "Direction": "雙向",
+        "SpeedLimit": "30",
+        "Area": "桃園區",
+        "EnforcementItem": "超速"
+      },
+      {
+        "No": "11",
+        "LocationOrRoadSection": "上海路段",
+        "Direction": "雙向",
+        "SpeedLimit": "40",
+        "Area":
